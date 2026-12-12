@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet Elaina Goryoka: a Detroit Mercy computer science student interested in front-end development, automotive technology, and community.">
+  <title>About — Elaina Goryoka</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="about">
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="Elaina Goryoka — home"><span class="brand-mark">EG</span><span>Elaina Goryoka</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNav"><span class="menu-symbol" aria-hidden="true">☰</span></button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <a href="index.html" data-page-link="home">Home</a>
+        <a href="about.html" data-page-link="about">About</a>
+        <a href="projects.html" data-page-link="projects">Work</a>
+        <a href="resume.html" data-page-link="resume">Resume</a>
+        <a href="faith.html" data-page-link="faith">Faith</a>
+        <a href="contact.html" data-page-link="contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-intro container about-intro">
+      <div class="about-intro-copy">
+        <p class="eyebrow">A little more about me</p>
+        <h1>A little beyond<br><em>the code.</em></h1>
+        <p class="lede">I’m a computer science student, a piano player, a tennis player, and someone who likes finding out how the things we use every day actually work.</p>
+      </div>
+      <figure class="polaroid about-intro-photo" style="--rot:3deg">
+        <div class="tape"></div>
+        <img class="portfolio-photo about-photo" src="images/about-sunlight.jpg" alt="Elaina sitting by a sunny window">
+        <figcaption class="caption">a little sunshine</figcaption>
+      </figure>
+    </section>
+
+    <section class="container about-story">
+      <div class="about-story-copy">
+        <p class="section-kicker">My story</p>
+        <h2>Making things<br>that <em>matter.</em></h2>
+        <p>I’m at the University of Detroit Mercy, studying computer science and working toward a master’s degree in Software Engineering through the five-year program. The part of software I’m most curious about is the interface—how a screen can make a complicated system feel simple. That’s one reason I’m interested in front-end development and in-car displays and infotainment systems.</p>
+        <p>Last summer, I worked as a research assistant on a website project for TCV Food Bank. I updated the landing, volunteer, and staff pages in WordPress and worked with a faculty supervisor and project stakeholders. It was a useful reminder that a website isn’t just a set of pages; it needs to help people find accurate information without making them work for it.</p>
+        <figure class="polaroid story-photo" style="--rot:-3deg">
+          <div class="tape"></div>
+          <img class="portfolio-photo about-photo" src="images/game-day.jpg" alt="Elaina wearing a blue-and-black football jersey">
+          <figcaption class="caption">game-day spirit</figcaption>
+        </figure>
+        <p>Right now, I’m also learning through two team projects: a patient support portal for VITIA Healthcare and a data-mining project with Growth Partner AI. I like that group work makes me explain what I’m doing, listen to other approaches, and adjust when an idea needs to change.</p>
+        <p>Outside class, I play tennis and piano, and I stay involved with the Chaldean community. My faith is a big part of my life, so I gave it its own page rather than trying to squeeze it into one sentence here.</p>
+      </div>
+
+      <aside class="values-note" aria-label="How I approach my work">
+        <div class="tape"></div>
+        <p class="script-note">A few things I bring</p>
+        <ul class="check-list">
+          <li>I like making interfaces easier to use</li>
+          <li>I learn by building, testing, and revising</li>
+          <li>I’m comfortable asking questions</li>
+          <li>I care about the people behind the project</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="container about-bottom">
+      <div class="about-next">
+        <p class="section-kicker">More of the story</p>
+        <h2>What grounds<br><em>my work.</em></h2>
+        <p>My Chaldean Catholic faith is part of my everyday life and one reason I want my work to be useful to others.</p>
+        <a class="text-link" href="faith.html">Read about my faith <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="polaroid bottom-photo" style="--rot:2.5deg">
+        <div class="tape"></div>
+        <img class="portfolio-photo about-photo" src="images/coffee-and-code.jpg" alt="Laptop open to C++ code beside an iced coffee">
+        <figcaption class="caption">coffee &amp; code</figcaption>
+      </figure>
+      <p class="photo-credit">Photos on this page are my own, taken during everyday moments.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="index.html">Elaina Goryoka</a>
+      <p>Thanks for stopping by. <span>© <span data-year></span></span></p>
+      <a href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
